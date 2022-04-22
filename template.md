@@ -1,3 +1,7 @@
+**마크다운 형식을 사용하기 위한 템플릿입니다.** <br>
+**이 문서의 api는 사용을 위한 것이 아닙니다** <br>
+---
+
 ## API name
 * **URL**
   `/test/query-string/login`
